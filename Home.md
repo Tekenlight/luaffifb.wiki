@@ -5,5 +5,3 @@ This is a fork of https://github.com/facebookarchive/luaffifb which is inturn a 
 A few additional functions have been added over and above the capablities that are in the parent repository, which are documented in the repository
 
 
----
-[../evlua](https://github.com/Tekenlight/.github/wiki/evlua)
